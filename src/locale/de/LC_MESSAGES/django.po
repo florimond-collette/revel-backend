@@ -135,7 +135,7 @@ msgid "Statement PDF not yet generated."
 msgstr "Kontoauszugs-PDF wurde noch nicht erstellt."
 
 msgid "Only active referrers can connect a Stripe account."
-msgstr "Nur aktive Referrers können ein Stripe-Konto verbinden."
+msgstr "Nur aktive Werber:innen können ein Stripe-Konto verbinden."
 
 msgid "Global Ban"
 msgstr "Globale Sperre"
@@ -768,25 +768,25 @@ msgid "You must connect your Stripe account first."
 msgstr "Du musst zuerst dein Stripe-Konto verbinden."
 
 msgid "The VAT ID is not valid according to VIES."
-msgstr "Die USt-IdNr. ist laut VIES nicht gültig."
+msgstr "Die USt.-IdNr. ist laut VIES nicht gültig."
 
 msgid ""
 "VIES validation service is temporarily unavailable. The VAT ID has been "
 "saved. Please try again later."
 msgstr ""
-"Der VIES-Validierungsdienst ist vorübergehend nicht verfügbar. Die USt-IdNr. "
+"Der VIES-Validierungsdienst ist vorübergehend nicht verfügbar. Die USt.-IdNr. "
 "wurde gespeichert. Bitte versuche es später noch einmal."
 
 #, python-format
 msgid "Country code must match the VAT ID prefix (%(prefix)s)."
 msgstr ""
-"Der Ländercode muss mit dem USt-IdNr.-Präfix übereinstimmen (%(prefix)s)."
+"Der Ländercode muss mit dem USt.-IdNr.-Präfix übereinstimmen (%(prefix)s)."
 
 msgid "Malware Detected - Admin Alert"
-msgstr "Malware erkannt - Administrator:innen-Warnung"
+msgstr "Malware erkannt - Admin-Warnung"
 
 msgid "Dear Administrator,"
-msgstr "Sehr geehrte:r Administrator:in,"
+msgstr "Liebe:r Admin,"
 
 msgid "Malware has been detected in a file upload:"
 msgstr "Malware wurde in einer hochgeladenen Datei erkannt:"
